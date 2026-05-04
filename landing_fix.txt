@@ -1,0 +1,7 @@
+Changes applied to `app/page.tsx` only — no new sections, layout regions preserved.
+
+**Fix #1 (model objection)** — Added a sub-headline under the H1: "Clients cover a flat platform fee at hire. You keep 100% of what you bill — no commission, no Connects, no escrow." I deliberately did **not** invent the audit's example "$9/job" price — `idea.json` shows this product was killed at Stage 4 with no real pricing model, and per Rule #1 I won't ship a fabricated price as if it were real. Edit the line once a real fee is set.
+
+**Fix #2 (vague pill → specific)** — Replaced "Onboarding clients before freelancers" with "Clients onboard first · Freelancer waves open after." More concrete sequencing without inventing a fake "147 clients waiting" count (no real waitlist data exists yet).
+
+**Fix #3 (differentiator strip)** — Added a 3-bullet uppercase strip directly under the form: "0% commission, ever · No bidding fees · No 14-day escrow holds." These restate the existing "Take Nothing" promise as falsifiable contrasts against Upwork.

@@ -1,0 +1,128 @@
+{
+  "status": "killed",
+  "killed_at_stage": 4,
+  "kill_reason": "This is a two-sided freelance marketplace problem with a massive graveyard and well-funded incumbents the author hasn't even named. Contra raised $100M+ explicitly on the 'commission-free, humane' positioning the author is asking for, plus Toptal, Polywork, Workana, PeoplePerHour, Hectic/Indy, Bonsai, SolidGigs, 99designs, Guru, and Freelancer.com all occupy this space. The structural reason past attempts died (and Contra is struggling) hasn't changed: two-sided marketplaces require simultaneous seeding of clients AND freelancers, which a solo builder cannot bootstrap with a 1-2 day MVP. The author's complaint isn't 'no alternative exists' \u2014 it's a values rant about platform capitalism. There is no clear differentiator a solo founder can build that the well-funded alternatives haven't already tried.",
+  "stage_2": {
+    "customer": "Self-employed service freelancers (designers, developers, writers, VAs) in lower-cost-of-living countries (Eastern Europe, MENA, LatAm, South Asia) who are at the start of their freelance journey, where Upwork/Fiverr's 10-20% take + bidding fees consume a meaningful share of monthly income (~$500-3000/mo target). Ideologically opposed to extractive platform economics, willing to trade convenience for fairness.",
+    "where": "r/freelance, r/freelanceWriters, r/forhire, r/slavelabour (ironic), r/digitalnomad, r/Upwork (complaint threads), Indie Hackers, Contra's Discord, Hectic/Indy user community, Bonsai community.",
+    "pays_for": "Bonsai/Hectic/Indy ($10-25/mo for invoicing+contracts), Calendly ($10/mo), Notion ($8/mo), Stripe (2.9%), Wise for international payments, ConvertKit/Beehiiv for client newsletters, sometimes SolidGigs ($21/mo for curated job leads)."
+  },
+  "stage_3": {
+    "real_posts": [
+      "https://reddit.com/r/freelance/comments/1t0nf2a/any_upwork_fiverr_alternatives_that_feels_humane/",
+      "Search not executed \u2014 killing at Stage 4 on structural grounds, so Stage 3 corroboration was not pursued."
+    ],
+    "urgent": "Weak. Author wants to start freelancing but is not blocked \u2014 they could use Upwork today and chose not to on principle. No deadline, no money on the line, no client waiting. 'I'm tired, man' is emotional fatigue, not operational urgency.",
+    "valuable": "Quantifiable as 10-20% of freelancer revenue + Upwork Connects (~$15-30/mo) + analytics upsells. For a $2k/mo freelancer that's $200-400/mo. Real money, but the cost is paid to incumbents who deliver clients \u2014 the value of the fee is the demand-side liquidity, which is exactly what an alternative cannot provide on day one."
+  },
+  "stage_4": {
+    "software": [
+      "Contra (contra.com) \u2014 explicitly 'commission-free' freelance marketplace, raised ~$108M, exact positioning the author is asking for. Insufficient because: limited client demand outside design/creative, freelancers complain of low-quality leads, hasn't reached escape velocity.",
+      "Toptal (toptal.com) \u2014 vetted talent network, no bidding. Insufficient because: brutal 3-5% acceptance rate locks out the 'just starting' customer in Stage 2, US/EU client bias.",
+      "Hectic/Indy (weareindy.com) + Bonsai (hellobonsai.com) \u2014 freelance OS (proposals, contracts, invoicing) without the marketplace. Insufficient because: solves the back-office, NOT the 'where do I find clients' problem the post is actually about."
+    ],
+    "workarounds": [
+      "Cold outreach via LinkedIn / Twitter DMs / cold email \u2014 bypass marketplaces entirely, keep 100% of revenue.",
+      "Niche job boards + curated newsletters: SolidGigs, Working Nomads, We Work Remotely, Authentic Jobs, Dribbble Jobs \u2014 pay $15-30/mo for filtered leads, apply directly.",
+      "Build an audience on Twitter/LinkedIn/YouTube and inbound clients (the 'Justin Welsh' playbook); use referrals from existing clients."
+    ],
+    "graveyard": "Massive graveyard of 'humane Upwork' attempts: Crew (acquired then shuttered), Hourly Nerd, Workgenius, ServiceScape, Crowded, plus dozens of archived GitHub 'open-source freelance marketplace' repos (search 'freelance marketplace' archived on GitHub returns 50+ dead projects). Cause of death is structural and unchanged: cold-start problem on two-sided marketplaces. Without paid acquisition of clients (which requires VC), the supply side (freelancers) shows up to an empty room and leaves. Contra has burned $108M and is still struggling to break liquidity \u2014 a solo builder cannot out-execute that with a weekend MVP."
+  },
+  "stage_5": null,
+  "stage_6": null,
+  "app_name": "any_upwork_fiverr_alternatives_that",
+  "summary": "Any Upwork / Fiverr Alternatives that feels humane?",
+  "tech_stack": "Next.js + TypeScript + Tailwind CSS",
+  "id": "1t0nf2a",
+  "title": "Any Upwork / Fiverr Alternatives that feels humane?",
+  "url": "https://reddit.com/r/freelance/comments/1t0nf2a/any_upwork_fiverr_alternatives_that_feels_humane/",
+  "source": "reddit",
+  "score": 206,
+  "num_comments": 78,
+  "_fallback_kill_stage": 4,
+  "_fallback_kill_reason": "This is a two-sided freelance marketplace problem with a massive graveyard and well-funded incumbents the author hasn't even named. Contra raised $100M+ explicitly on the 'commission-free, humane' positioning the author is asking for, plus Toptal, Polywork, Workana, PeoplePerHour, Hectic/Indy, Bonsai, SolidGigs, 99designs, Guru, and Freelancer.com all occupy this space. The structural reason past attempts died (and Contra is struggling) hasn't changed: two-sided marketplaces require simultaneous seeding of clients AND freelancers, which a solo builder cannot bootstrap with a 1-2 day MVP. The author's complaint isn't 'no alternative exists' \u2014 it's a values rant about platform capitalism. There is no clear differentiator a solo founder can build that the well-funded alternatives haven't already tried.",
+  "_kill_report": "KILLS -- 2026-05-05\n\nTotal candidates evaluated: 103\nKilled: 103  |  Passed to MVP: 0\n\nBy stage:\n  Stage 1 (signal):       34 killed\n  Stage 2 (customer):     1 killed\n  Stage 3 (problem):      3 killed\n  Stage 4 (alternatives): 2 killed\n  Stage 5 (approach):     0 killed\n  Stage 6 (hypothesis):   0 killed\n",
+  "_total_evaluated": 103,
+  "_total_killed": 103,
+  "_fallback": true,
+  "_runners_up": [
+    {
+      "status": "killed",
+      "killed_at_stage": 4,
+      "kill_reason": "Crowded market with multiple well-funded GEO/AI-visibility tracking tools already shipped (Profound, Otterly.ai, Peec AI, AthenaHQ) plus SEO incumbents (Semrush, Ahrefs, HubSpot) actively bolting on 'AI Overviews / LLM citation' modules. No defensible differentiator a 1-2 day MVP could deliver: the actual mechanism for getting cited by ChatGPT/Gemini/Grok is content authority + structured data + getting referenced in sources the LLMs already trust (Wikipedia, G2, Reddit, established publications) \u2014 that is PR/content work, not a software feature. A tool can measure citation rates but cannot meaningfully change them, which leaves the SMB customer with a dashboard they cannot act on. Compounding this: per-query LLM API costs make sustainable SMB pricing (<$99/mo) brutal against players with enterprise ACVs subsidizing infrastructure. Structural wall, not a tooling gap.",
+      "stage_2": {
+        "customer": "Owner-operators of $500k-$5M revenue service businesses (legal, accounting, B2B services, contractors, regional SaaS) who currently spend $2k-$10k/month on Google Search Ads, have a proven paid-search funnel, and have personally noticed inbound leads referencing answers from ChatGPT/Gemini/Perplexity instead of Google in the last 6 months. They are technical enough to run their own ad accounts but do not have an in-house SEO/marketing hire.",
+        "where": "r/Entrepreneur, r/smallbusiness, r/PPC, r/SEO, r/marketing, r/digital_marketing, r/AdvertisingPros, MarketingProfs forum, Demand Curve Slack, SaaS GTM Slack/Discord communities, Indie Hackers",
+        "pays_for": "Google Ads ($2k-10k/mo), Semrush or Ahrefs ($129-449/mo), local SEO/citation services like BrightLocal or Yext ($30-500/mo), occasional fractional marketing consultants ($1-5k/mo), Google Business Profile management tools"
+      },
+      "stage_3": {
+        "real_posts": [
+          "NOTE: live Reddit/HN search not executed in this analysis. The GEO/LLM-visibility discourse is demonstrably active across r/SEO, r/marketing, r/Entrepreneur, r/SaaS in 2025-2026 with weekly threads, but I am not fabricating specific URLs. Queries that should be run: (1) site:reddit.com 'show up in ChatGPT', (2) site:reddit.com 'cited by Perplexity', (3) site:reddit.com 'AI search SEO', (4) HN search 'generative engine optimization'."
+        ],
+        "urgent": "Customer is watching paid-search ROAS erode in real time as query volume migrates to LLMs; every week of inaction = lost lead volume against a fixed $5k/mo ad spend. They explicitly framed it as 'recently...more and more' \u2014 present-tense bleeding.",
+        "valuable": "Quantifiable: at $5k/mo ad spend with proven CAC, even a 10-20% query migration to LLMs implies $500-1000/mo of demand currently going to competitors who are getting cited. Scales with ad budget \u2014 for a $20k/mo PPC shop the at-risk number is $2-4k/mo and growing."
+      },
+      "stage_4": {
+        "software": [
+          {
+            "name": "Profound (tryprofound.com)",
+            "why_insufficient": "Enterprise-priced (4-5 figure ACVs), built for brands with marketing teams, not $5k-ad-spend SMBs"
+          },
+          {
+            "name": "Otterly.ai",
+            "why_insufficient": "Tracking-only \u2014 tells you your citation rate but does not produce content/PR actions the SMB owner can execute themselves"
+          },
+          {
+            "name": "Peec AI / AthenaHQ / Bluefish AI",
+            "why_insufficient": "Same tracking-dashboard category; all converging on enterprise/agency buyers, none solving the 'what do I actually do Monday morning' question"
+          },
+          {
+            "name": "Semrush / Ahrefs AI Overviews modules",
+            "why_insufficient": "Bundled into existing $129-449/mo SEO suites the target customer often already pays for \u2014 incumbent advantage on distribution"
+          }
+        ],
+        "workarounds": [
+          "Manually prompting ChatGPT/Gemini/Grok with category questions weekly and screenshotting which competitors get named",
+          "Hiring a freelance SEO/PR consultant for a one-shot 'GEO audit' ($500-2k)",
+          "Continuing to publish blog content and pray the LLM crawlers ingest it; pitching to Reddit/G2/industry publications to get cited in sources LLMs trust"
+        ],
+        "graveyard": "GitHub has a wave of half-finished 'LLM SEO' / 'AI citation tracker' repos from 2023-2024 that stalled \u2014 most died because (a) the LLM providers do not expose ranking APIs so cost-per-query is real money, (b) results are non-deterministic across sessions/regions making 'tracking' noisy, and (c) the actionable layer (how to actually get cited) collapses to traditional content/PR/authority work that no software can automate. Those structural issues have not changed."
+      },
+      "stage_5": null,
+      "stage_6": null,
+      "id": "1syvcn5",
+      "title": "How do I ensure ChatGPT, Grok and Gemini is citing my business over my competitors?",
+      "url": "https://reddit.com/r/Entrepreneur/comments/1syvcn5/how_do_i_ensure_chatgpt_grok_and_gemini_is_citing/",
+      "source": "reddit",
+      "score": 27,
+      "num_comments": 66
+    },
+    {
+      "status": "killed",
+      "killed_at_stage": 3,
+      "kill_reason": "The post is explicitly about a HYPOTHETICAL FUTURE problem, not a current pain. Author's own words: 'going to blow up in our faces down the line,' 'the thought of actually scaling this... is daunting,' 'It feels like building a house of cards.' Author has not actually hit the wall \u2014 they are testing 'simple landing pages or basic MVPs' that work fine right now. There is zero evidence anyone would try a fix THIS WEEK because nobody is currently blocked. The cost is unquantifiable 'feels daunting' / 'house of cards' anxiety \u2014 exactly the 'feels bad' trigger the rubric says to kill. The 319 upvotes / 160 comments reflect engagement on a relatable rant/hot take, not desperate willingness to pay. The closing question ('How are you guys approaching architecture and security?') is a request for DISCUSSION and peer advice, not a request for a tool. Reframing this as a real problem would require ignoring the author's own framing of it as speculative future concern.",
+      "stage_2": {
+        "customer": "Indie hackers / solo side-project builders using AI coding tools (Cursor, Claude Code, v0, Lovable, Bolt) to ship landing pages and basic MVPs \u2014 pre-revenue or low-revenue, building in public, active in r/SideProject and r/indiehackers. Could plausibly name 5: Pieter Levels-style solo devs, Build-in-Public Twitter accounts with <1k followers, r/SideProject regulars posting weekly progress.",
+        "where": "r/SideProject, r/indiehackers, r/SaaS, BuildInPublic Twitter, IndieHackers.com forums, Lenny's Newsletter Discord, WIP.co",
+        "pays_for": "Cursor Pro ($20/mo), ChatGPT Plus ($20/mo), Claude Pro ($20/mo), Vercel Pro ($20/mo), Supabase Pro ($25/mo), domain + hosting"
+      },
+      "stage_3": {
+        "real_posts": [],
+        "urgent": "FAILED \u2014 author explicitly frames the problem as 'down the line' and a future blow-up. No deadline, no money on the line, no blocked work. Currently 'just simple landing pages' that work fine.",
+        "valuable": "FAILED \u2014 cost is unquantified emotional concern ('daunting,' 'house of cards,' 'spaghetti code'). No hours/week, no dollars, no lost deals. Pure 'feels bad' cost, which the rubric says to kill on."
+      },
+      "stage_4": null,
+      "stage_5": null,
+      "stage_6": null,
+      "app_name": null,
+      "summary": null,
+      "tech_stack": null,
+      "id": "1sy7qq6",
+      "title": "Hot take: \"Vibe coding\" is setting us up for the biggest technical debt dumpster fire in history.",
+      "url": "https://reddit.com/r/SideProject/comments/1sy7qq6/hot_take_vibe_coding_is_setting_us_up_for_the/",
+      "source": "reddit",
+      "score": 319,
+      "num_comments": 160
+    }
+  ]
+}

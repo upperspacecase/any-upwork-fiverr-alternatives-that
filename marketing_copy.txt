@@ -1,0 +1,17 @@
+HOOK: Upwork takes $150 from a $1,500 month. We take nothing.
+
+SUBHEADLINE: For designers, developers, writers, and VAs in Warsaw, Cairo, São Paulo, and Manila — keep every dollar you bill.
+
+VALUE_PROP:
+- 0% commission. No bidding credits. Clients pay the platform, not you.
+- Direct client introductions. No auctions against 50 strangers underbidding you.
+- Free to join. No application, no portfolio gate, no 3% acceptance rate.
+
+CTA: Claim your free profile
+
+SECONDARY_CTA: See what you'd keep
+
+OBJECTIONS:
+- **"If I don't pay, who does?"** Clients pay a flat monthly fee to post briefs and message. Your invoices are never touched, ever.
+- **"Are there actually clients here?"** We onboard clients before freelancers. If your category has fewer than 10 live briefs the week you sign up, we tell you on the signup screen — no fake marketplace.
+- **"Contra is already commission-free. Why you?"** Contra was built for US-based creative pros and most of its briefs go to them. We're built for developers, writers, and VAs outside the US and EU — the freelancers Contra's demand-side doesn't reach and Toptal's filter rejects.

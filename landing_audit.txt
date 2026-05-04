@@ -1,0 +1,15 @@
+SCORE: 6/10
+
+TOP 3 FIXES:
+1. **Answer the "how do you make money?" objection directly under the H1.** Add one line: "We charge clients a flat $9/job. You keep 100% of what you bill." (Or whatever the real model is.) Without this, "We take nothing" reads as too-good-to-be-true and triggers skepticism instead of desire — the Dry "claim without proof" problem at maximum strength.
+2. **Replace the buried "Onboarding clients before freelancers" pill with a specific counted proof point** — e.g. "147 clients waiting before we open to freelancers." This directly answers the #1 fear of any freelancer evaluating a new marketplace ("another empty platform"), and specificity = credibility. Vague claim → falsifiable claim.
+3. **Add a 3-bullet differentiator strip below the form (or above the cities section):** "0% commission, ever · No bidding fees · Direct payments — no 14-day escrow." Right now the page makes one promise ("nothing") but doesn't enumerate what *specifically* is gone vs. Upwork. Three concrete contrasts make the value visualizable in 5 seconds.
+
+GREEN FLAGS:
+- H1 passes all three Dry tests: concrete numbers ($150/$1,500), falsifiable, and the comparative anchor against Upwork is hard to copy verbatim.
+- "Take Nothing" is a Purple-Cow-grade brand promise baked into positioning, not bolted on.
+- City list (Warsaw, Cairo, São Paulo, Manila, Lagos, Karachi, Kyiv) is identity-alignment copy — the smallest viable audience sees themselves immediately.
+- CTA is benefit-led ("Claim your free profile") not label-led ("Sign up").
+- Privacy microcopy ("No marketing list, no resale — just one email when it's your turn") matches the ideological audience perfectly; it's permission-based, not extractive.
+- Hero demo with "$1,500 → $1,500" gives a moving proof element that reinforces the headline visually.
+- Layout is clean, hierarchy is uncluttered, and the page resists the feature-dump anti-pattern.

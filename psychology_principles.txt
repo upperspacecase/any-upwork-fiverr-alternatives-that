@@ -1,0 +1,13 @@
+PRINCIPLE 1: Loss Aversion
+  Why it fits: This audience already feels Upwork's 10–20% as visceral theft of $50–600/month — making the extracted amount concrete (not abstract %) converts existing pain into signup pressure faster than any benefit framing.
+  How to apply: Above the CTA, embed a 3-input fee calculator ("monthly Upwork earnings → hours billed → fees paid") that outputs a single bold line: "Upwork has taken $4,812 from you this year." The CTA below reads "Stop losing this →" and gates the waitlist signup. The calculation itself becomes the test signal — anyone who completes inputs + signs up is qualified.
+
+PRINCIPLE 2: Noble Edge Effect
+  Why it fits: This customer is ideologically opposed to extractive platforms — they'll commit to a mission they share, not a feature list, and will distrust any page that looks like another VC-backed marketplace.
+  How to apply: Replace the standard hero pattern (product screenshot + benefit bullets) with a one-paragraph manifesto stating the economic stance verbatim: "We take 0%. We charge freelancers a flat $9/mo because your livelihood is not a revenue stream." Sign it with a real founder name + photo. Link a public pricing-and-economics page (margins, costs) directly under the CTA. Authenticity is the conversion lever, not polish.
+
+PRINCIPLE 3: In-Group Bias (peer-scoped Social Proof)
+  Why it fits: A new freelancer in Cairo or Lahore won't be moved by "10,000 users" — they need to see freelancers from their region/discipline have already committed, or they'll assume the platform is Western-only and irrelevant to their client pipeline.
+  How to apply: Place a live, geo/role-segmented counter directly above the CTA: "163 designers in MENA · 89 developers in LatAm · 47 writers in South Asia on the waitlist." Pull real signups by region from the form itself (no fabrication) — if numbers are too small at launch, show the named first-100 founder list with country flags instead. Generic counters here will hurt; specificity is the whole point.
+
+Watch for Persuasion Creep: do NOT stack countdown timers, fake scarcity, or "limited founding member spots" on top of these. This audience is pattern-matching for extractive-platform tactics — one whiff of manipulation and Noble Edge collapses into Reactance.

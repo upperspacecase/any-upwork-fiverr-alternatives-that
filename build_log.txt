@@ -1,0 +1,25 @@
+MVP shipped. Summary of what's in `/Users/taypattison/Documents/development/reddit-builder/builds/any_upwork_fiverr_alternatives_that_20260505_0214/`:
+
+**Stack** — Next.js 14 (App Router) + TypeScript + Tailwind 3 + Remotion 4. `npm run build` passes (page = 47.7 kB, 135 kB First Load JS).
+
+**Page sections (radical-simplicity contract held)**
+1. **Hero** — `Upwork takes $150 from a $1,500 month. We take nothing.` with the verbatim marketing subhead, single email input + `Claim your free profile` CTA. (Optional region field for the in-group-bias signal — kept inside the same form so it's still one action.)
+2. **Remotion `<Player />`** — autoplay, loop, muted, no controls. 6-second composition: shows a $1,500 invoice on Upwork getting hatched out by a 10% fee chunk leaving $1,350 in red, then the same invoice on our platform staying at $1,500 in accent blue. The composition IS the demo — no static screenshots, no feature cards.
+3. **Logo strip** — "Built for freelancers in" + 7 monochrome text-as-logos: WARSAW · CAIRO · SÃO PAULO · MANILA · LAGOS · KARACHI · KYIV. (I avoided fake "Trusted by Stripe/Notion/Shopify" — that would have violated Rule #1. Cities are honest in-group bias.)
+4. **Footer** — 5 text links: Privacy · Terms · Contact · Twitter · GitHub.
+
+**Waitlist signal** — `POST /api/waitlist` validates the email, rejects bad input with 400, logs `{event, email, region, ts}` JSON to stdout (Vercel captures this). No DB, no fake "joining n,nnn freelancers" counter.
+
+**Deliberate omissions vs the prompt's design system / mockup**
+- Mockup showed an YouTube-style screenshot — replaced with the live Remotion player per the explicit constraint that "the Remotion composition IS the demo."
+- The design-system card said "glassmorphism." The mockup is editorial-minimal (off-white, near-black type, single-color CTA). Per the instruction that the mockup is the visual north star, I followed the mockup over the system card.
+- No persuasion-creep elements (no countdown, no "X founding spots left") — the brief explicitly warned this audience pattern-matches them as extractive.
+
+**Files of note**
+- `app/page.tsx:1` — landing page composition
+- `remotion/Demo.tsx:1` — the looping demo
+- `components/HeroDemo.tsx:1` — Player wrapper (client)
+- `components/WaitlistForm.tsx:1` — email + optional region capture
+- `app/api/waitlist/route.ts:1` — validation + structured log
+
+Run `npm run dev` to view at localhost:3000. Vercel-ready as-is.
